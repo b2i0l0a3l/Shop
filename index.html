@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <div class="card">
+            <div class="topbar">
+                <div>                    
+                    <h1>JavaScript Shop (indexed DB)</h1>
+                    <div class="muted">Products stored in indexedDB - basket persists while tab is open</div>
+                </div>
+                <span class="pill">IndexedDB . Products store . Cart store</span>
+            </div>
+
+            <div class="grid">
+                
+                <div class="products" id="products">
+                    <div data-id="1" class="card">
+                        <div class="product-info">
+                            <h3>Mechanical Keyboard</h3>
+                            <span class="muted">Backlit,blue switches, USB-C</span>
+                        </div>
+                        <div class="down">
+                            <span data-price="79.99" id="price">$79.99</span>
+                            <button type="button">Add To Basket</button>
+                        </div>
+                    </div>
+                    <div data-id="2" class="card">
+                        <div class="product-info">
+                            <h3>Wirless Mouse</h3>
+                            <span class="muted">Backlit,blue switches, USB-C</span>
+                        </div>
+                        <div class="down">
+                            <span  id="price">$29.50</span>
+                            <button type="button">Add To Basket</button>
+                        </div>
+                    </div>
+                    <div data-id="3" class="card">
+                        <div class="product-info">
+                            <h3>USB-C Hub</h3>
+                            <span class="muted">Backlit,blue switches, USB-C</span>
+                        </div>
+                        <div class="down">
+                            <span  id="price">$39.00</span>
+                            <button type="button">Add To Basket</button>
+                        </div>
+                    </div>
+                    <div data-id="4" class="card">
+                        <div class="product-info">
+                            <h3>Noise Cancelling Headphones</h3>
+                            <span class="muted">Backlit,blue switches, USB-C</span>
+                        </div>
+                        <div class="down">
+                            <span id="price">$129.99</span>
+                            <button type="button">Add To Basket</button>
+                        </div>
+                    </div><div data-id="5" class="card">
+                        <div class="product-info">
+                            <h3>Webcam HD</h3>
+                            <span class="muted">Backlit,blue switches, USB-C</span>
+                        </div>
+                        <div class="down">
+                            <span id="price">$54.75</span>
+                            <button type="button">Add To Basket</button>
+                        </div>
+                    </div>
+                    <div data-id="6" class="card">
+                        <div   class="product-info">
+                            <h3>Laptop Stand</h3>
+                            <span class="muted">Backlit,blue switches, USB-C</span>
+                        </div>
+                        <div class="down">
+                            <span id="price">$24.99</span>
+                            <button type="button">Add To Basket</button>
+                        </div>
+                    </div>
+                     
+                </div>
+                <div class="basket" id="basket">
+                    <h2>Basket</h2>
+                    <div class="list" id="list">
+
+                        
+                   
+                    </div>
+                    <div class="footer">
+                        <div class="meta"> 
+                            Total:
+                            <span id="total">$00.00</span>
+                        </div>
+                        <div class="action">
+                            <button data-action="clear" id="clear" class="danger" type="button">clear Basket</button>
+                            <button data-action="checkout" id="checkout" type="button">Checkout -></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>

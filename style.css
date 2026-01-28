@@ -1,0 +1,126 @@
+:root{
+    color-scheme: dark;
+}
+*{
+    box-sizing: border-box;
+    --bg : linear-gradient(to right, #141e30,#243b55);
+    --s-bg : rgba(255, 255, 255, 0.06);
+    --border-color : rgba(255, 255, 255, 0.12);
+    --radius : 18px;
+}
+body{
+    margin: 0;
+    padding: 24px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial,
+        sans-serif;
+    background: var(--bg);
+    color: #e9eefc;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{ 
+    background: var(--s-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 10px 16px;
+}
+h1 {
+    font-size: 18px;
+    margin: 0;
+}
+h2{
+    font-size: 16px;
+}
+h3{
+    margin: 0;
+    margin-bottom: 3px;
+}
+.muted {
+    opacity: 0.75;
+}
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+.pill{
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    opacity: 0.9;
+    font-size: 12px;
+
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 16px;
+}
+button{
+    border: 0;
+    border-radius: 12px;
+    padding: 10px 14px;
+    cursor: pointer;
+    background: #4f7cff;
+    color: white;
+    font-weight: 800;
+    box-shadow: 0px 0px 15px 0px #4f7cff;
+}
+button.danger{
+    background: #ff0353;
+    box-shadow: 0px 0px 15px 0px #ff0353;
+
+}
+.down{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+.products{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.basket{
+    background-color: var(--s-bg);
+    padding: 0px 12px;
+    border-radius: var(--radius);
+    height: fit-content;
+}
+.product {
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+.list{
+    display: grid;
+    gap: 10px;
+}
+.meta, .action{
+    margin: 12px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#price{
+        font-weight: bold;
+    color: #aefd04;
+
+}
+#total{
+    font-size: 20px;
+    font-weight: bold;
+    color: #aefd04;
+}
+
+.circle{
+    border-radius: 50%;
+}
